@@ -1,0 +1,17 @@
+RewriteEngine On
+RewriteBase /cheers-club/
+
+# Redirect to index.php if not a file or directory
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]
+
+# Security: Deny access to sensitive files
+<FilesMatch "\.(sql|md|env|git)$">
+    Deny from all
+</FilesMatch>
+
+# Protect includes directory
+<FilesMatch "^includes/">
+    Deny from all
+</FilesMatch>

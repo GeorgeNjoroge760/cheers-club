@@ -1,0 +1,23 @@
+# OS files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Logs
+*.log
+
+# Uploaded images (keep directory, ignore files)
+uploads/products/*
+!uploads/products/.gitkeep
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+
+# No env files
+.env
